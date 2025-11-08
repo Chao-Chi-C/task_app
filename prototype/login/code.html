@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login - Task App</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4A90E2", // From user prompt
+              "background-light": "#F4F6F8", // From user prompt
+              "background-dark": "#101922", // Keeping this dark mode from the base config
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            @apply font-display;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col items-center justify-center p-4">
+<!-- Logo Container -->
+<div class="flex justify-center items-center mb-8">
+<div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-primary">
+<span class="material-symbols-outlined text-white text-4xl">task_alt</span>
+</div>
+</div>
+<!-- Headline & Body Text -->
+<div class="w-full max-w-sm text-center">
+<h1 class="text-slate-900 dark:text-white text-3xl font-bold leading-tight">Welcome Back</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pt-2">Log in to your account to continue.</p>
+</div>
+<!-- Form Container -->
+<div class="mt-8 w-full max-w-sm">
+<div class="flex flex-col gap-4">
+<!-- Username Field -->
+<label class="flex flex-col w-full">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">Username or Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-[15px] text-base font-normal leading-normal" placeholder="Enter your username or email" type="email" value=""/>
+</label>
+<!-- Password Field -->
+<label class="flex flex-col w-full">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-[15px] rounded-r-none border-r-0 pr-2 text-base font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<div class="text-slate-400 dark:text-slate-500 flex border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center pr-[15px] rounded-r-lg border-l-0">
+<span class="material-symbols-outlined text-2xl">visibility</span>
+</div>
+</div>
+</label>
+</div>
+<!-- Forgot Password Link -->
+<div class="mt-4 text-right">
+<a class="text-primary text-sm font-medium hover:underline" href="#">Forgot Password?</a>
+</div>
+<!-- Login Button -->
+<div class="mt-6">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary h-14 px-6 text-base font-medium text-white shadow-sm hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 dark:focus:ring-offset-background-dark">
+                    Login
+                </button>
+</div>
+<!-- Social Login Separator (Optional) -->
+<div class="relative flex items-center py-6">
+<div class="flex-grow border-t border-slate-300 dark:border-slate-700"></div>
+<span class="mx-4 flex-shrink text-sm text-slate-500 dark:text-slate-400">Or continue with</span>
+<div class="flex-grow border-t border-slate-300 dark:border-slate-700"></div>
+</div>
+<!-- Social Login Buttons (Optional) -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-14 px-4 text-base font-medium text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700/50">
+<img class="h-6 w-6" data-alt="Google logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpThEFJlHxmmdTXZX_39TMjAeH_Wx5TFLCNdN-dFTjCZ2V3kYA6KXnUPZ34L37yMfgMV-t-2YIy6agGb1vIW4MlR4RH4qdkSsAIh9UtWUNXW0KXuvnSjNkcuNs3maApLF_Lr58yqhlB1xf1CcgyYcRKagjbC6RRLHoUE0BWipY1Zv4SSOxrKnCjCc-jl8lts8CV9r77_J-jRwfzi6CiEjd9epLCWkJx0HZsRQz_HQwYXk5hOKRAD05UoSNe63QQupgAS6Q434fvkCD"/>
+<span>Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-14 px-4 text-base font-medium text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700/50">
+<img class="h-6 w-6 dark:invert" data-alt="Apple logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtBAAMaCLDHllO0FVQkrtbuxe7xUxBpQQcrLVk7AKU_NbjVkvY4ycTz6mfcUvF9NHTjnjPAeEzKfb0Q1LOyFqJPbhEVJVLkIGNYO7uuVWgdKjTUrWjaeyoqPLFiGDH97ubBElfZvtKRuwzDM3AZMTd2oHHh0foUW6pJYX71n2CdNABegPLGiDSwv3mnnUF37pCbaafPH16msApLMGPIhx_4reE_Of85g6OBzOPIddqRyizvbZjeRHczvz0sPMPiXSrOkcm4WkNIToA"/>
+<span>Apple</span>
+</button>
+</div>
+</div>
+<!-- Sign Up Link -->
+<div class="mt-12 text-center">
+<p class="text-slate-600 dark:text-slate-400">
+                Don't have an account? <a class="font-medium text-primary hover:underline" href="#">Sign up</a>
+</p>
+</div>
+</div>
+</body></html>

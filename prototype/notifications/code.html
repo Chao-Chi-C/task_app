@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifications Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-col flex-1">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-200 dark:border-gray-800">
+<div class="flex size-12 shrink-0 items-center"></div>
+<h1 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Notifications</h1>
+<div class="flex w-12 items-center justify-end"><p class="text-primary text-sm font-medium leading-normal shrink-0">Mark read</p></div>
+</header>
+<!-- Chips / Filters -->
+<div class="flex gap-3 p-4 bg-background-light dark:bg-background-dark overflow-x-auto whitespace-nowrap">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4"><p class="text-white text-sm font-medium leading-normal">All</p></button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-700/60 pl-4 pr-4">
+<p class="text-gray-800 dark:text-gray-300 text-sm font-medium leading-normal">Unread</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-700/60 pl-4 pr-4">
+<p class="text-gray-800 dark:text-gray-300 text-sm font-medium leading-normal">Mentions</p>
+</button>
+</div>
+<!-- Main Content: Notifications List -->
+<main class="flex-1 pb-24 px-4 space-y-2">
+<!-- Date Grouping: Today -->
+<h2 class="text-sm font-bold uppercase text-gray-500 dark:text-gray-400 pt-4 pb-2">Today</h2>
+<!-- Notification Item: New Message -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/50 p-3 min-h-[72px] justify-between rounded-xl">
+<div class="flex items-center gap-4">
+<img class="object-cover rounded-full h-12 w-12" data-alt="Profile picture of John Doe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW69elUPInLjFjsgUm162EoOA2cuGJf1QKdM35xZ9ik4qaKrdcJfvfPeZXGI8rxmzmyYDecE6j_iaJg-RpPlJDCQZToHLx6kIxq0SwPBuNRU3h55JREmnZ5s5q7nkAdPxXFisIdX7h9grJCEUDr4ycXJ9h98GUJHWuX1tT5yxwVrNvJEctpoaQ_Ga7akLDOqFRu26GnGMZes0rOcIoQ0H47vU26Z0f8nwPI5awQJ2J4PEo2xuf_W3NpDUY2fOEWZnzUgrqpCN_Omt9"/>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-2">John Doe sent you a message on 'Website Redesign'</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">5m ago</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center"><div class="size-2 rounded-full bg-red-500"></div></div>
+</div>
+</div>
+<!-- Notification Item: Task Update -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/50 p-3 min-h-[72px] justify-between rounded-xl">
+<div class="flex items-center gap-4">
+<div class="text-gray-900 dark:text-white flex items-center justify-center rounded-full bg-yellow-400/20 dark:bg-yellow-500/30 shrink-0 size-12">
+<span class="material-symbols-outlined text-yellow-600 dark:text-yellow-400">hourglass_top</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-2">'Develop Landing Page' was marked as 'In Progress'</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">2h ago</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center"><div class="size-2 rounded-full bg-red-500"></div></div>
+</div>
+</div>
+<!-- Notification Item: New Task Invite -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/50 p-3 min-h-[72px] justify-between rounded-xl">
+<div class="flex items-center gap-4">
+<div class="text-gray-900 dark:text-white flex items-center justify-center rounded-full bg-blue-400/20 dark:bg-blue-500/30 shrink-0 size-12">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">person_add</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-2">You've been invited to collaborate on 'Mobile App UI Kit'.</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">4h ago</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center"><div class="size-2 rounded-full bg-red-500"></div></div>
+</div>
+</div>
+<!-- Date Grouping: Yesterday -->
+<h2 class="text-sm font-bold uppercase text-gray-500 dark:text-gray-400 pt-4 pb-2">Yesterday</h2>
+<!-- Notification Item: Task Completion -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/50 p-3 min-h-[72px] justify-between rounded-xl">
+<div class="flex items-center gap-4">
+<div class="text-gray-900 dark:text-white flex items-center justify-center rounded-full bg-green-400/20 dark:bg-green-500/30 shrink-0 size-12">
+<span class="material-symbols-outlined text-green-600 dark:text-green-400">task_alt</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-2">'Logo Creation' has been completed.</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Yesterday</p>
+</div>
+</div>
+<div class="shrink-0"><div class="flex size-7 items-center justify-center"></div></div>
+</div>
+<!-- Notification Item: Payment Confirmation -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/50 p-3 min-h-[72px] justify-between rounded-xl">
+<div class="flex items-center gap-4">
+<div class="text-gray-900 dark:text-white flex items-center justify-center rounded-full bg-green-400/20 dark:bg-green-500/30 shrink-0 size-12">
+<span class="material-symbols-outlined text-green-600 dark:text-green-400">paid</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-2">Payment of $50 for 'Social Media Banners' has been confirmed.</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Yesterday</p>
+</div>
+</div>
+<div class="shrink-0"><div class="flex size-7 items-center justify-center"></div></div>
+</div>
+</main>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-800/80 border-t border-gray-200 dark:border-gray-700 backdrop-blur-lg">
+<div class="flex justify-around h-16 items-center max-w-md mx-auto">
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-2xl">list_alt</span>
+<span class="text-xs font-medium">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<span class="text-xs font-medium">Notifications</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

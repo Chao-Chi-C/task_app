@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-screen w-full max-w-md flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 pb-3">
+<h1 class="flex-1 text-center text-xl font-bold text-slate-900 dark:text-white">Settings</h1>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-4 pb-24">
+<!-- Account Section -->
+<section class="mt-4">
+<h2 class="px-2 pb-2 text-base font-semibold text-slate-500 dark:text-slate-400">Account</h2>
+<div class="space-y-1 overflow-hidden rounded-xl bg-white dark:bg-slate-800/50">
+<a class="flex items-center gap-4 p-4 transition-colors hover:bg-slate-50 dark:hover:bg-slate-700/50" href="#">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="flex-1 truncate text-base font-medium text-slate-800 dark:text-slate-200">Edit Profile</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<div class="mx-4 border-t border-slate-200 dark:border-slate-700/60"></div>
+<a class="flex items-center gap-4 p-4 transition-colors hover:bg-slate-50 dark:hover:bg-slate-700/50" href="#">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<p class="flex-1 truncate text-base font-medium text-slate-800 dark:text-slate-200">Change Password</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Preferences Section -->
+<section class="mt-8">
+<h2 class="px-2 pb-2 text-base font-semibold text-slate-500 dark:text-slate-400">Preferences</h2>
+<div class="space-y-1 overflow-hidden rounded-xl bg-white dark:bg-slate-800/50">
+<div class="flex items-center gap-4 p-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="flex-1 truncate text-base font-medium text-slate-800 dark:text-slate-200">Notification Settings</p>
+<button aria-checked="true" class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-primary transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark" role="switch" type="button">
+<span class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out translate-x-5"></span>
+</button>
+</div>
+</div>
+</section>
+<!-- Payment Section -->
+<section class="mt-8">
+<h2 class="px-2 pb-2 text-base font-semibold text-slate-500 dark:text-slate-400">Payment</h2>
+<div class="space-y-1 overflow-hidden rounded-xl bg-white dark:bg-slate-800/50">
+<a class="flex items-center gap-4 p-4 transition-colors hover:bg-slate-50 dark:hover:bg-slate-700/50" href="#">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">payment</span>
+</div>
+<p class="flex-1 truncate text-base font-medium text-slate-800 dark:text-slate-200">Payment Methods</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<div class="mx-4 border-t border-slate-200 dark:border-slate-700/60"></div>
+<a class="flex items-center gap-4 p-4 transition-colors hover:bg-slate-50 dark:hover:bg-slate-700/50" href="#">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<p class="flex-1 truncate text-base font-medium text-slate-800 dark:text-slate-200">Billing History</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Logout Button -->
+<div class="mt-12">
+<button class="w-full rounded-xl bg-red-100/80 dark:bg-red-900/30 py-3.5 text-center text-base font-bold text-red-600 dark:text-red-400 transition-colors hover:bg-red-200/80 dark:hover:bg-red-900/50">
+                    Logout
+                </button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 border-t border-slate-200 bg-white/80 backdrop-blur-sm dark:border-slate-700/60 dark:bg-background-dark/80">
+<div class="mx-auto flex h-20 max-w-md items-center justify-around px-2">
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">list_alt</span>
+<span class="text-xs font-medium">Tasks</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<span class="text-xs font-bold">Settings</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>
